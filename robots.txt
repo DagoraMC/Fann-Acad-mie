@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://fann-academie.fr/sitemap.xml
