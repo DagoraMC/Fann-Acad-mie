@@ -195,7 +195,6 @@ footer nav a,footer summary{font-size:.8rem;font-weight:600;letter-spacing:.12em
 footer a:hover{color:var(--gold-2)}
 footer .contact-line{margin-top:22px;display:flex;flex-wrap:wrap;gap:8px 24px}
 footer .contact-line a{text-decoration:none}
-footer .area{margin-top:10px;font-size:.85rem;opacity:.85}
 footer details{margin-top:24px;border-top:1px solid rgba(255,255,255,.1);padding-top:18px}
 footer summary{cursor:pointer;width:max-content;max-width:100%}
 footer details p{margin-top:12px;max-width:72ch;line-height:1.7}
@@ -270,3 +269,67 @@ footer .social a:hover{background:var(--gold-2);color:var(--navy)}
 
 .brand b,.nav a{white-space:nowrap}
 .nav{gap:24px}
+
+/* professeur */
+.prof{padding-block:clamp(48px,7vw,72px)}
+.prof-card{display:flex;align-items:center;gap:clamp(20px,4vw,40px)}
+.prof-card>div{min-width:0;display:grid;gap:10px}
+.prof .wrap.prof-card{border-block:1px solid var(--rule-gold);padding-block:clamp(28px,4vw,40px)}
+.prof-ico{width:clamp(56px,8vw,76px);height:auto;flex:none;color:var(--gold)}
+.prof h2{font-size:clamp(1.6rem,3.4vw,2.3rem)}
+.prof-award{font-family:var(--f-serif);font-weight:700;font-size:clamp(1.05rem,2vw,1.3rem);color:var(--gold)}
+.prof-award sup{font-size:.6em}
+@media (max-width:560px){.prof-card{flex-direction:column;align-items:flex-start}}
+
+/* prix et conditions */
+.slot .price{display:block;margin-top:6px;font-size:.95rem;font-weight:400;color:var(--ink-soft)}
+.slot .price b{font-weight:600;color:var(--navy)}
+.fine{margin-top:22px;font-size:.88rem;color:var(--ink-soft)}
+.deadline{display:inline-flex;align-items:center;gap:10px;margin-top:14px;font-weight:600;color:var(--navy)}
+.deadline::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--gold);flex:none}
+.referral{margin-top:clamp(36px,5vw,52px);background:var(--navy);color:var(--white);padding:clamp(26px,4vw,40px);display:grid;gap:10px;border-top:3px solid var(--gold-2)}
+.referral .eyebrow{color:var(--gold-2)}
+.referral h3{color:var(--white);font-size:clamp(1.5rem,3vw,2rem)}
+.referral p{color:rgba(255,255,255,.8);max-width:62ch}
+.referral b{color:var(--gold-2)}
+
+/* v-déc : ajustements */
+.prof{padding-block:0}
+.prof .wrap.prof-card{padding-block:clamp(24px,3.5vw,34px)}
+section:has(+ .prof){padding-bottom:clamp(40px,5vw,56px)}
+.prof + section{padding-top:clamp(40px,5vw,56px)}
+.prof-award{display:flex;align-items:center;gap:10px}
+.prof-award .medal{width:1.5em;height:1.5em;flex:none}
+.slot .dur{font-size:1rem;font-weight:500;color:var(--navy);margin-top:4px}
+.slot .price{font-size:.88rem;font-weight:400;color:var(--ink-soft)}
+.slot .price em{font-style:italic}
+.week .deadline{margin-top:14px;font-size:.92rem}
+.referral{background:var(--white);color:var(--ink);border:1px solid var(--rule-gold);border-top:3px solid var(--gold)}
+.referral h3{color:var(--navy)}
+.referral p{color:var(--ink-soft)}
+.referral b{color:var(--gold)}
+.referral .small{font-size:.88rem}
+.referral{background:transparent}
+
+/* v-déc 2 : page plus aérée */
+.prof .wrap.prof-card{display:flex;align-items:center;justify-content:space-between;gap:clamp(24px,5vw,64px);border-block:1px solid var(--rule-gold);padding-block:clamp(30px,4vw,44px)}
+.prof-text{display:grid;gap:10px;min-width:0}
+.prof-award{display:block;font-family:var(--f-body);font-weight:500;font-size:clamp(1rem,1.8vw,1.12rem);color:var(--ink-soft);font-style:italic}
+.prof .medal{width:clamp(52px,7vw,72px);height:auto;flex:none;color:var(--gold);padding-left:clamp(20px,4vw,40px);border-left:1px solid var(--rule-gold);box-sizing:content-box}
+@media (max-width:560px){.prof .wrap.prof-card{flex-direction:row}.prof .medal{width:44px;padding-left:16px}}
+
+.weeks{gap:clamp(48px,6vw,72px)}
+.week h3{border-bottom:1px solid var(--rule-gold);padding-bottom:16px}
+.slot{padding:26px 0;border-bottom:1px solid rgba(15,34,82,.07)}
+.slot .lvl{font-size:1.08rem;font-weight:600}
+.slot .dur{display:block;font-size:.95rem;font-weight:400;color:var(--ink);margin-top:6px}
+.slot .price{display:block;font-size:.84rem;font-weight:400;color:var(--ink-soft);margin-top:3px;letter-spacing:.01em}
+.week .deadline{margin-top:20px;font-weight:500;font-size:.9rem;color:var(--ink-soft)}
+.fine{margin-top:clamp(36px,5vw,48px);text-align:center}
+.referral{border:0;border-top:1px solid var(--rule-gold);background:transparent;padding:clamp(32px,4vw,44px) 0 0;margin-top:clamp(36px,5vw,48px);text-align:center;justify-items:center}
+.referral p{margin-inline:auto}
+.prof-award sup{margin-left:.12em}
+.slot .dur{margin-top:4px}
+.slot .price{margin-top:9px}
+
+footer .area{margin-top:10px;font-size:.85rem;opacity:.85}
